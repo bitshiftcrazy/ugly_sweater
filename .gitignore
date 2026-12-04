@@ -1,0 +1,33 @@
+# KiCad backups
+*-backups/
+*.bak
+*.bck
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# KiCad local settings and temporary files
+*.kicad_prl
+~*.lck
+*.tmp
+fp-info-cache
+*-cache.lib
+
+# Generated reports
+DRC.rpt
+ERC.rpt
+
+# Personal project notes
+/ugly_sweater.org
+
+# Editor temporary files
+*~
+\#*\#
+.\#*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Generated Markdown previews
+/README.html
+/assembly.html
