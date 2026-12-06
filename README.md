@@ -142,11 +142,20 @@ to upload them to a fab.
 
 See [assembly.md](assembly.md).
 
+Or (if you already have the board) for graphical instructions, the [assembly and operating manual](ugly_sweater_manual.pdf)
+
 ## License
 
 This project is open hardware, licensed under the CERN Open Hardware
 Licence Version 2 - Strongly Reciprocal (CERN-OHL-S v2).
 
 See [LICENSE](LICENSE) for the full licence text.
+
+The [assembly and operating manual](ugly_sweater_manual.pdf)
+is licensed under the [Creative Commons Attribution 4.0 International
+licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Third-party photographs and historical materials retain their
+respective copyright and licensing status.
 
 Copyright (c) 2026 miss.molerat.

@@ -5,7 +5,8 @@ The instructions assume someone relatively new to soldering (and PCBs), more adv
 
 Imho it's doable for total beginners, you'll need some patience then tho.
 
-A printable instruction leaflet with pictures will be included here soon!
+If you already have a board, here's the [assembly and operating manual](ugly_sweater_manual.pdf).
+This leaflet provides some teeny tiny historical contezxt as well and its looks are inspired by 60s/70s electronics manuals and magazines (I'm trapped in a Canva subscription for my DnD campaign so I'm making good use of that subscription...).
 
 Assembly duration: including winding the toroids (donuts), soldering and weaving, an afternoon.
 
